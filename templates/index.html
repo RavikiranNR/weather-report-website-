@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Weather App</title>
+<meta name="description" content="Modern, stylish, SEO-friendly weather app with live weather updates.">
+<meta name="theme-color" content="#4facfe">
+<link rel="icon" type="image/png" href="{{ url_for('static', filename='icon.png') }}">
+<link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="app-container">
+    <form id="weatherForm" class="search-bar">
+        <input type="text" id="city" placeholder="Enter city" required>
+        <button type="submit">Search</button>
+    </form>
+    <div id="result" class="weather-card"></div>
+</div>
+
+<canvas id="weatherCanvas"></canvas>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

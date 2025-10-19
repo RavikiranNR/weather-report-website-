@@ -1,0 +1,15 @@
+{
+  "name": "Vibrant Weather App",
+  "short_name": "WeatherApp",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#83a4d4",
+  "theme_color": "#4facfe",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
